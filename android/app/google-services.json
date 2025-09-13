@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "715596942881",
+    "project_id": "taskmanager-4371f",
+    "storage_bucket": "taskmanager-4371f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715596942881:android:382f2e1fac33edd2ce9d60",
+        "android_client_info": {
+          "package_name": "com.example.task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqfk4_AdjVd0ak6eaF2jjWMswUp9m2MBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
